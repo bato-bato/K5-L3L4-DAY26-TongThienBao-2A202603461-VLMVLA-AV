@@ -1,0 +1,15 @@
+time,command,commit,solution_sha,outcome
+2026-12-13T00:05:01+07:00,predict A,3e60745,cccf5a193d48,344 ký tự
+2026-12-13T00:05:01+07:00,predict B,3e60745,cccf5a193d48,365 ký tự
+2026-12-13T00:05:02+07:00,predict C,3e60745,cccf5a193d48,373 ký tự
+2026-12-13T00:05:02+07:00,predict E,3e60745,cccf5a193d48,407 ký tự
+2026-12-13T00:05:17+07:00,predict A,3e60745,cccf5a193d48,344 ký tự
+2026-12-13T00:05:18+07:00,predict B,3e60745,cccf5a193d48,365 ký tự
+2026-12-13T00:05:18+07:00,predict C,3e60745,cccf5a193d48,373 ký tự
+2026-12-13T00:05:19+07:00,predict E,3e60745,cccf5a193d48,407 ký tự
+2026-12-13T00:05:51+07:00,tau,3e60745,cccf5a193d48,"lần 1, chọn tau 0.6, eval 5/5, 16 s"
+2026-12-13T00:06:32+07:00,guard --fallback,3e60745,cccf5a193d48,"lần 1, chọn lane, eval 5/5, 41 s"
+2026-12-13T00:07:25+07:00,stale,3e60745,cccf5a193d48,"lần 1, 53 s"
+2026-12-13T00:07:59+07:00,handback,3e60745,cccf5a193d48,"lần 1, 23/25 eval tới đích, 34 s"
+2026-12-13T00:08:03+07:00,window,3e60745,cccf5a193d48,W0.5:P0.12/R0.23 W1:P0.09/R0.33 W2:P0.06/R0.41 W3:P0.05/R0.57
+2026-12-13T00:08:10+07:00,jerk,3e60745,cccf5a193d48,blend0:132.49 blend0.5:17.36
